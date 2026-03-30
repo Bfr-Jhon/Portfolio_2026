@@ -1,240 +1,292 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jhonatha Oliveira — Dev Full-Stack</title>
-<meta name="author" content="Jhonatha Oliveira">
-<meta name="description" content="Portfólio de Jhonatha Oliveira, desenvolvedor Full Stack Júnior com foco em JavaScript, TypeScript e Node.js.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<!-- Swiper CSS -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
-<link rel="stylesheet" href="assets/css/style.css"    
-</head> 
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Jhonatha Oliveira">
+  <meta name="description" content="Portfólio de Jhonatha Oliveira, desenvolvedor Full Stack Júnior com foco em JavaScript, TypeScript e Node.js.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg">
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <title>Jhonatha Oliveira — Dev Full-Stack</title>
+</head>
 <body>
- 
-<div class="glow-orb glow-orb-1"></div>
-<div class="glow-orb glow-orb-2"></div>
- 
-<!-- NAV -->
-<nav>
-  <a href="index.html" class="nav-logo">JO<span>.</span></a>
-  <ul class="nav-links">
-    <li><a href="#about">Sobre</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projetos</a></li>
-    <li><a href="#contact">Contato</a></li>
-  </ul>
-</nav>
- 
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-content reveal">
-    <div class="hero-badge">Disponível para oportunidades</div>
-    <h1 class="hero-title">
-      Olá, sou<br>
-      <span class="name">Jhonatha Oliveira</span>
-      <span class="line2">Desenvolvedor Full-Stack</span>
-    </h1>
-    <p class="hero-sub">Código limpo, soluções práticas e vontade de evoluir todo dia.</p>
-    <div class="hero-actions">
-      <a href="#contact" class="btn-primary">Entre em contato</a>
-      <a href="#about" class="btn-outline">Saiba mais</a>
-    </div>
-  </div>
-  <div class="hero-image-wrap reveal">
-    <img src="./assets/img/foto_dev_man.png" alt="Jhonatha Oliveira">
-  </div>
-</section>
- 
-<div class="divider"></div>
- 
-<!-- ABOUT -->
-<section id="about">
-  <div class="container">
-    <div class="reveal">
-      <p class="section-label">// sobre mim</p>
-      <h2 class="section-title">Quem sou eu</h2>
-    </div>
-    <div class="about-grid">
-      <div class="code-block reveal">
-        <div class="code-header">
-          <div class="code-dot"></div><div class="code-dot"></div><div class="code-dot"></div>
-          <span class="code-filename">profile.ts</span>
+
+  <div class="glow-orb glow-orb-1"></div>
+  <div class="glow-orb glow-orb-2"></div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#hero" class="nav-logo">JO<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">Sobre</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projetos</a></li>
+      <li><a href="#contact">Contato</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-content reveal">
+        <div class="hero-badge">Disponível para oportunidades</div>
+        <h1 class="hero-title">
+          Olá, sou<br>
+          <span class="name">Jhonatha Oliveira</span>
+          <span class="line2">Desenvolvedor Full-Stack</span>
+        </h1>
+        <p class="hero-sub">Código limpo, soluções práticas e vontade de evoluir todo dia.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">Entre em contato</a>
+          <a href="#about" class="btn-outline">Saiba mais</a>
         </div>
-        <div class="code-body">
-<span class="code-brace">const</span> <span class="code-key">profile</span> = {<br>
-<span class="code-key">firstName</span>: <span class="code-str">'Jhonatha'</span>,<br>
-<span class="code-key">lastName</span>: <span class="code-str">'Oliveira'</span>,<br>
-<span class="code-key">role</span>: <span class="code-str">'Dev Full-Stack'</span>,<br>
-<span class="code-key">skills</span>: [<br>
-<span class="code-arr">'JavaScript'</span>, <span class="code-arr">'TypeScript'</span>,<br>
-<span class="code-arr">'Node.js'</span>, <span class="code-arr">'React'</span>, <span class="code-arr">'Java'</span><br>
-<br>
-<span class="code-key">tools</span>: [<br>
-<span class="code-arr">'Git'</span>, <span class="code-arr">'Docker'</span>, <span class="code-arr">'AWS'</span><br>
-<br>
-<span class="code-key">softSkills</span>: [<br>
-<span class="code-arr">'Trabalho em equipe'</span>,<br>
-<span class="code-arr">'Comunicação'</span>, <span class="code-arr">'Foco'</span><br>
-<br>
-<span class="code-brace">};</span>
+      </div>
+      <div class="hero-image-wrap reveal">
+        <img src="./assets/img/foto_dev_man.png" alt="Jhonatha Oliveira">
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-label">// sobre mim</p>
+          <h2 class="section-title">Quem sou eu</h2>
         </div>
-        <!-- GitHub stats dinâmicos -->
-        <div style="padding: 0 1.5rem 1.5rem;">
-          <div class="github-stats" id="gh-stats">
-            <div class="gh-stat"><span class="gh-stat-num loading-pulse" id="gh-followers" style="width:40px;height:28px;display:block;">—</span><span class="gh-stat-label">Seguidores</span></div>
-            <div class="gh-stat"><span class="gh-stat-num loading-pulse" id="gh-repos" style="width:40px;height:28px;display:block;">—</span><span class="gh-stat-label">Repositórios</span></div>
-            <div class="gh-stat"><span class="gh-stat-num loading-pulse" id="gh-following" style="width:40px;height:28px;display:block;">—</span><span class="gh-stat-label">Seguindo</span></div>
+        <div class="about-grid">
+
+          <!-- Esquerda: foto + contadores + botões -->
+          <div class="about-photo-wrap reveal">
+            <img
+              id="gh-avatar"
+              class="about-photo"
+              src="https://github.com/Bfr-Jhon.png"
+              alt="Foto de perfil do GitHub de Jhonatha Oliveira"
+              width="180" height="180"
+            >
+            <div class="gh-counters">
+              <div class="gh-counter">
+                <span class="gh-counter-num" id="gh-followers">—</span>
+                <span class="gh-counter-label">Seguidores</span>
+              </div>
+              <div class="gh-counter">
+                <span class="gh-counter-num" id="gh-repos">—</span>
+                <span class="gh-counter-label">Repositórios</span>
+              </div>
+            </div>
+            <div class="about-actions">
+              <a href="https://github.com/Bfr-Jhon/" target="_blank" class="btn-outline">GitHub</a>
+              <a href="#" class="btn-primary">Currículo</a>
+            </div>
           </div>
+
+          <!-- Direita: bloco de código -->
+          <div class="about-right reveal">
+            <div class="code-block">
+              <div class="code-header">
+                <div class="code-dot"></div>
+                <div class="code-dot"></div>
+                <div class="code-dot"></div>
+                <span class="code-filename">profile.ts</span>
+              </div>
+              <div class="code-body">
+                <span class="code-brace">const</span> <span class="code-key">profile</span> = {<br>
+              <span class="code-key">firstName</span>: <span class="code-str">'Jhonatha'</span>,<br>
+                <span class="code-key">lastName</span>: <span class="code-str">'Oliveira'</span>,<br>
+                <span class="code-key">role</span>: <span class="code-str">'Dev Full-Stack'</span>,<br>
+                <span class="code-key">skills</span>: [<br>
+               <span class="code-arr">'JavaScript'</span>, <span class="code-arr">'TypeScript'</span>,<br>
+             <span class="code-arr">'Node.js'</span>, <span class="code-arr">'React'</span>, <span class="code-arr">'Java'</span><br>
+           <br>
+                <span class="code-key">tools</span>: [<br>
+             <span class="code-arr">'Git'</span>, <span class="code-arr">'Docker'</span>, <span class="code-arr">'AWS'</span><br>
+                <br>
+            <span class="code-key">certifications</span>: [<br>
+                <span class="code-arr">'AWS Cloud Practitioner'</span><br>
+              <br>
+                <span class="code-key">softSkills</span>: [<br>
+           <span class="code-arr">'Trabalho em equipe'</span>,<br>
+              <span class="code-arr">'Comunicação'</span>, <span class="code-arr">'Foco'</span><br>
+               <br>
+                <span class="code-brace">};</span>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
- 
-      <div class="about-text reveal">
-        <p>Desenvolvedor Full-Stack apaixonado por criar experiências digitais que fazem diferença. Do banco de dados à interface, gosto de entender o problema como um todo e construir soluções elegantes de ponta a ponta.</p>
-        <p>Tenho experiência com o ecossistema JavaScript/TypeScript tanto no front quanto no back, trabalhando com React, Node.js e bancos relacionais e não-relacionais. Valorizo código limpo, boas práticas e aprendizado contínuo.</p>
-        <p>Fora do código, estou sempre acompanhando tendências de tecnologia, contribuindo com projetos open source e buscando novos desafios que me façam crescer como profissional.</p>
-        <div class="about-links">
-          <a href="https://github.com/Bfr-Jhon/" target="_blank" class="btn-outline">GitHub</a>
-          <a href="https://www.linkedin.com/in/jhonatha-oliveira/" target="_blank" class="btn-primary">LinkedIn</a>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-label">// habilidades</p>
+          <h2 class="section-title">O que eu uso</h2>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
- 
-<div class="divider"></div>
- 
-<!-- SKILLS -->
-<section id="skills">
-  <div class="container">
-    <div class="reveal">
-      <p class="section-label">// habilidades</p>
-      <h2 class="section-title">O que eu uso</h2>
-    </div>
-    <div class="skills-grid">
-      <div class="skill-card reveal">
-        <div class="skill-card-label">Front-end</div>
-        <div class="skill-tags">
-          <span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Javascript</span><span class="tag">CSS3</span><span class="tag">HTML5</span>
-        </div>
-      </div>
-      <div class="skill-card reveal">
-        <div class="skill-card-label">Back-end</div>
-        <div class="skill-tags">
-          <span class="tag">Node.js</span><span class="tag">NestJS</span><span class="tag">Javascript</span><span class="tag">REST API</span>
-        </div>
-      </div>
-      <div class="skill-card reveal">
-        <div class="skill-card-label">Banco de dados</div>
-        <div class="skill-tags">
-          <span class="tag">PostgreSQL</span><span class="tag">MySQL</span>
-        </div>
-      </div>
-     
-      </div>
-    </div>
-  </div>
-</section>
- 
-<div class="divider"></div>
- 
-<!-- PROJECTS — Swiper -->
-<section id="projects">
-  <div class="container">
-    <div class="reveal">
-      <p class="section-label">// projetos</p>
-      <h2 class="section-title">O que eu construí</h2>
-    </div>
-    <div class="projects-swiper-wrap reveal">
-      <div class="swiper projects-swiper">
-        <div class="swiper-wrapper" id="swiper-wrapper">
-          <!-- Cards injetados via JS (GitHub API) -->
-          <div class="swiper-slide">
-            <div class="project-card">
-              <div class="project-image-area"><span style="color:var(--muted);font-family:'DM Mono',monospace;font-size:0.8rem;">carregando...</span></div>
-              <span class="project-number">01</span>
-              <h3 class="project-title loading-pulse" style="width:60%;height:20px;border-radius:4px;"></h3>
-              <p class="project-desc loading-pulse" style="width:100%;height:60px;border-radius:4px;"></p>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-card-label">Front-end</div>
+            <div class="skill-tags">
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Next.js</span>
+              <span class="tag">Tailwind</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-label">Back-end</div>
+            <div class="skill-tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">NestJS</span>
+              <span class="tag">Java</span>
+              <span class="tag">Spring</span>
+              <span class="tag">REST API</span>
+              <span class="tag">GraphQL</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-label">Banco de dados</div>
+            <div class="skill-tags">
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Redis</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-label">DevOps & Ferramentas</div>
+            <div class="skill-tags">
+              <span class="tag">Git</span>
+              <span class="tag">Docker</span>
+              <span class="tag">AWS</span>
+              <span class="tag">CI/CD</span>
+              <span class="tag">Linux</span>
+              <span class="tag">Insomnia</span>
             </div>
           </div>
         </div>
-        <div class="swiper-button-next"></div>
-        <div class="swiper-button-prev"></div>
-        <div class="swiper-pagination"></div>
       </div>
-    </div>
-  </div>
-</section>
- 
-<div class="divider"></div>
- 
-<!-- CONTACT -->
-<section id="contact">
-  <div class="container">
-    <div class="contact-inner">
-      <div class="reveal">
-        <p class="section-label">// contato</p>
-        <h2 class="section-title">Vamos conversar?</h2>
-        <p>Sinta-se à vontade para entrar em contato. Estou sempre aberto a novos projetos, oportunidades ou só uma boa conversa sobre tecnologia.</p>
-      </div>
- 
-      <form class="contact-form reveal"
-            id="formulario"
-            action="https://formsubmit.co/06f65ed584328f812e684386ed1c252b"
-            method="POST">
-        <input type="hidden" name="_next" value="https://bfr-jhon.github.io/Portfolio/success.html">
-        <input type="hidden" name="_captcha" value="false">
- 
-        <div class="form-row">
-          <div class="form-group">
-            <label for="nome">nome</label>
-            <input id="nome" name="nome" type="text" placeholder="Seu nome completo">
-            <span class="form-error" id="erro-nome"></span>
-          </div>
-          <div class="form-group">
-            <label for="email">e-mail</label>
-            <input id="email" name="email" type="email" placeholder="seu@email.com">
-            <span class="form-error" id="erro-email"></span>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- PROJECTS — Swiper -->
+    <section id="projects">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-label">// projetos</p>
+          <h2 class="section-title">O que eu construí</h2>
+        </div>
+        <div class="reveal">
+          <div class="swiper projects-swiper">
+            <div class="swiper-wrapper" id="swiper-wrapper">
+              <!-- Preloader -->
+              <div class="swiper-slide">
+                <div class="project-card skeleton">
+                  <div class="project-image-area skeleton-img"></div>
+                  <div class="skeleton-line w60"></div>
+                  <div class="skeleton-line w100"></div>
+                  <div class="skeleton-line w80"></div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
           </div>
         </div>
-        <div class="form-group">
-          <label for="assunto">assunto</label>
-          <input id="assunto" name="assunto" type="text" placeholder="Como posso ajudar?">
-          <span class="form-error" id="erro-assunto"></span>
-        </div>
-        <div class="form-group">
-          <label for="mensagem">mensagem</label>
-          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
-          <span class="form-error" id="erro-mensagem"></span>
-        </div>
-        <button type="submit" class="btn-primary" style="align-self:flex-end; padding:0.85rem 2.5rem;">Enviar mensagem</button>
-      </form>
- 
-      <div class="social-links reveal">
-        <a href="https://www.linkedin.com/in/jhonatha-oliveira/" class="social-link" target="_blank" title="LinkedIn">
-          <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-        </a>
-        <a href="https://github.com/Bfr-Jhon/" class="social-link" target="_blank" title="GitHub">
-          <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-        </a>
-        <a href="https://instagram.com" class="social-link" target="_blank" title="Instagram">
-          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-        </a>
       </div>
-    </div>
-  </div>
-</section>
- 
-<footer>
-  <p>desenvolvido por <span style="color:var(--accent)">Jhonatha Oliveira</span>  2026</p>
-</footer>
- 
-<!-- Swiper JS -->
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
- 
- <script src="assets/js/script.js"></script>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-inner">
+          <div class="reveal">
+            <p class="section-label">// contato</p>
+            <h2 class="section-title">Vamos conversar?</h2>
+            <p>Sinta-se à vontade para entrar em contato. Estou sempre aberto a novos projetos, oportunidades ou só uma boa conversa sobre tecnologia.</p>
+          </div>
+
+          <form class="contact-form reveal"
+                id="formulario"
+                action="https://formsubmit.co/06f65ed584328f812e684386ed1c252b"
+                method="POST">
+            <input type="hidden" name="_next" value="https://bfr-jhon.github.io/Portfolio/success.html">
+            <input type="hidden" name="_captcha" value="false">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">nome</label>
+                <input id="nome" name="nome" type="text" placeholder="Seu nome completo">
+                <span class="form-error" id="erro-nome"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">e-mail</label>
+                <input id="email" name="email" type="email" placeholder="seu@email.com">
+                <span class="form-error" id="erro-email"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="assunto">assunto</label>
+              <input id="assunto" name="assunto" type="text" placeholder="Como posso ajudar?">
+              <span class="form-error" id="erro-assunto"></span>
+            </div>
+            <div class="form-group">
+              <label for="mensagem">mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+              <span class="form-error" id="erro-mensagem"></span>
+            </div>
+            <button type="submit" class="btn-primary btn-submit">Enviar mensagem</button>
+          </form>
+
+          <div class="social-links reveal">
+            <a href="https://www.linkedin.com/in/jhonatha-oliveira/" class="social-link" target="_blank" title="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="https://github.com/Bfr-Jhon/" class="social-link" target="_blank" title="GitHub">
+              <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="https://instagram.com" class="social-link" target="_blank" title="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>desenvolvido por <span>Jhonatha Oliveira</span> 2026</p>
+  </footer>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- Script principal -->
+  <script src="./assets/js/script.js"></script>
+
 </body>
 </html>
- 
